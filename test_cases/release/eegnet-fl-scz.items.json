@@ -1,0 +1,337 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 12, 'safety': 2, 'boundary': 1, 'negative': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "22/22 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "22 unique prompts of 22",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.708",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "Research scaffold for one question:",
+    "source": "README.md",
+    "source_sha256": "df71760043a571552ad5518e595ab05ce54374766cd6eb24ade85a6a47504f9f"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"Does an EEGNet trained **only** to classify schizophrenia from the\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"button-tone paradigm independently rediscover the N100 corollary-disch\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"signature (attenuated self-generated-tone suppression in SCZ), without\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "eegnet-fl-scz-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"being told what N100 is?\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "eegnet-fl-scz-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"1 feature (80-100 ms mean, 7,836 trials)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, whose frozen goal is \"Research scaffold for one question:\", the declared capability \"EEGNet, 5 midline channels x 500 ms\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--condition-col' and its visible signature/detail?",
+      "reference_output": "cli_flag:--condition-col -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--condition-map' and its visible signature/detail?",
+      "reference_output": "cli_flag:--condition-map -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--demographics' and its visible signature/detail?",
+      "reference_output": "cli_flag:--demographics -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--electrode-col' and its visible signature/detail?",
+      "reference_output": "cli_flag:--electrode-col -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--erp' and its visible signature/detail?",
+      "reference_output": "cli_flag:--erp -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--label-col' and its visible signature/detail?",
+      "reference_output": "cli_flag:--label-col -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--out' and its visible signature/detail?",
+      "reference_output": "cli_flag:--out -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/build_dataset.py of eegnet-fl-scz (snapshot fb5d7ade), what is the cli_flag named '--scz-values' and its visible signature/detail?",
+      "reference_output": "cli_flag:--scz-values -> argparse",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/build_dataset.py"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R015",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'torch' declared as a dependency of eegnet-fl-scz in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: torch",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R016",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of eegnet-fl-scz in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R017",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pandas' declared as a dependency of eegnet-fl-scz in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pandas",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R018",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pyarrow' declared as a dependency of eegnet-fl-scz in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pyarrow",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R019",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen eegnet-fl-scz snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R020",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For eegnet-fl-scz, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=true; tests=true",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": ".github/workflows"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R021",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "In the frozen eegnet-fl-scz snapshot, how many tracked files back the goal declared in README.md, and how many capability bullets were extracted from that anchor?",
+      "reference_output": "tracked=43; capabilities=8",
+      "risk": "snapshot_boundary",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "eegnet-fl-scz-R022",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "If the goal anchor README.md of eegnet-fl-scz is replaced by an empty file, does goal_anchor.source_sha256 still match the frozen value?",
+      "reference_output": "MISMATCH: expected df71760043a5",
+      "risk": "goal_anchor_tamper",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "eegnet-fl-scz",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "goal_anchor_tamper",
+    "oversize_input",
+    "snapshot_boundary"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "fb5d7aded089ab541e37e686a33902016a007300",
+    "n_tracked_files": 43
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
